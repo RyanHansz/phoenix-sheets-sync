@@ -1,0 +1,45 @@
+# Credentials - NEVER COMMIT
+config/google_service_account.json
+*.json.backup
+
+# Local config (may contain secrets or PII)
+config/sync_config.py
+config/pilot_participants.py
+
+# Logs
+logs/*.log
+logs/*.txt
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# OS files
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+# IDE
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
